@@ -110,7 +110,7 @@ analytics.addEventListener('pointerleave',()=>analytics.querySelectorAll('img,.m
 
 // Infinite creator rail and rotating specialty word.
 const trustedRail=document.querySelector('.trusted-rail');const trustedSet=document.querySelector('.trusted-set');if(trustedRail&&trustedSet){const clone=trustedSet.cloneNode(true);clone.setAttribute('aria-hidden','true');trustedRail.appendChild(clone)}
-const words=['web design','WordPress','SEO strategy','CRM systems','GoHighLevel'];const changingWord=document.querySelector('.changing-word');let wordIndex=0;if(!reducedMotion)setInterval(()=>{wordIndex=(wordIndex+1)%words.length;changingWord.animate([{opacity:1,transform:'translateY(0)'},{opacity:0,transform:'translateY(-25px)'}],{duration:220}).finished.then(()=>{changingWord.textContent=words[wordIndex];changingWord.animate([{opacity:0,transform:'translateY(25px)'},{opacity:1,transform:'none'}],{duration:300})})},2400);
+const words=['web design','graphic design','WordPress','SEO strategy','CRM systems','GoHighLevel','Odoo solutions'];const changingWord=document.querySelector('.changing-word');let wordIndex=0;if(!reducedMotion)setInterval(()=>{wordIndex=(wordIndex+1)%words.length;changingWord.animate([{opacity:1,transform:'translateY(0)'},{opacity:0,transform:'translateY(-25px)'}],{duration:220}).finished.then(()=>{changingWord.textContent=words[wordIndex];changingWord.animate([{opacity:0,transform:'translateY(25px)'},{opacity:1,transform:'none'}],{duration:300})})},2400);
 
 // Selected portfolio filters.
 document.querySelectorAll('.work-filters button').forEach((button)=>button.addEventListener('click',()=>{
