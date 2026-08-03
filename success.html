@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="description" content="Your portfolio enquiry has been sent successfully to Oluwamuyiwa Godwin.">
+  <title>Message Received — Oluwamuyiwa Godwin</title>
+  <script>try{if(localStorage.getItem('ogColorMode')==='dark')document.documentElement.dataset.colorMode='dark'}catch(_){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="success-body">
+  <header class="success-header">
+    <a class="brand" href="./"><span class="brand-mark">OG</span><span>Oluwamuyiwa Godwin</span></a>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><span class="theme-sun" aria-hidden="true">☀</span><span class="theme-moon" aria-hidden="true">☾</span></button>
+    <a class="success-header-home" href="./">Back to portfolio</a>
+  </header>
+
+  <main class="success-stage">
+    <span class="success-float one" aria-hidden="true">HTML</span>
+    <span class="success-float two" aria-hidden="true">ODOO</span>
+    <section class="success-card">
+      <div class="success-check" aria-hidden="true">✓</div>
+      <p class="section-kicker">Message sent successfully</p>
+      <h1>Thank you.<br><em>Your message is in.</em></h1>
+      <p class="success-message">Your project enquiry has reached me. I’ll review the details and reply as soon as possible using the contact information you provided.</p>
+      <div class="success-actions">
+        <a href="./">Back to homepage ↗</a>
+        <a class="success-whatsapp" href="https://wa.me/2348182134332?text=Hello%20Oluwamuyiwa%2C%20I%20just%20submitted%20a%20project%20enquiry%20through%20your%20portfolio." target="_blank" rel="noopener noreferrer">Continue on WhatsApp</a>
+      </div>
+      <p class="success-reference">A copy of your enquiry has been delivered to tommygogd@gmail.com.</p>
+    </section>
+  </main>
+
+  <footer class="success-footer"><span>© <span id="successYear"></span> Oluwamuyiwa Godwin</span><span>Designed by Oluwamuyiwa Godwin</span></footer>
+  <script>
+    const toggle=document.querySelector('.theme-toggle');
+    const applyMode=(dark)=>{if(dark)document.documentElement.dataset.colorMode='dark';else delete document.documentElement.dataset.colorMode;toggle.setAttribute('aria-pressed',String(dark));toggle.setAttribute('aria-label',`Switch to ${dark?'light':'dark'} mode`);toggle.title=`Switch to ${dark?'light':'dark'} mode`};
+    applyMode(document.documentElement.dataset.colorMode==='dark');
+    toggle.addEventListener('click',()=>{const dark=document.documentElement.dataset.colorMode!=='dark';applyMode(dark);try{localStorage.setItem('ogColorMode',dark?'dark':'light')}catch(_){}});
+    document.querySelector('#successYear').textContent=String(new Date().getFullYear());
+  </script>
+</body>
+</html>
