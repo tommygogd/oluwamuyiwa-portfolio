@@ -1,6 +1,8 @@
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const finePointer = matchMedia('(pointer:fine)').matches;
 const cursor = document.querySelector('.mega-cursor');
+const currentYear = document.querySelector('#currentYear');
+if (currentYear) currentYear.textContent = String(new Date().getFullYear());
 
 // Large cursor.
 if (finePointer) {
